@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Collect candidate positive-news links. This does not fact-check or publish stories."""
-from datetime import datetime
+from datetime import datetime, timezone, timedelta
+from email.utils import parsedate_to_datetime
 from zoneinfo import ZoneInfo
 from urllib.request import Request, urlopen
 from urllib.parse import urlparse
@@ -16,7 +17,6 @@ FEEDS = [
     ("ScienceDaily", "https://www.sciencedaily.com/rss/top/science.xml"),
     ("ScienceDaily Health", "https://www.sciencedaily.com/rss/health_medicine.xml"),
     ("ScienceDaily Environment", "https://www.sciencedaily.com/rss/earth_climate.xml"),
-    ("EurekAlert", "https://www.eurekalert.org/rss.xml"),
 ]
 
 POSITIVE = {
@@ -74,6 +74,23 @@ def parse_feed(source, url):
                 found.append((source, title, summary, link, date))
     return found
 
+def published_at(value):
+    if not value:
+        return None
+    try:
+        parsed = parsedate_to_datetime(value)
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=timezone.utc)
+        return parsed.astimezone(timezone.utc)
+    except Exception:
+        try:
+            parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+            if parsed.tzinfo is None:
+                parsed = parsed.replace(tzinfo=timezone.utc)
+            return parsed.astimezone(timezone.utc)
+        except Exception:
+            return None
+
 def score(title, desc):
     text = (title + " " + desc).lower()
     if any(term in text for term in NEGATIVE):
@@ -86,9 +103,13 @@ def main():
         print(f"Not the 6 AM Pacific run ({now:%H:%M}); exiting.")
         return
     candidates, errors = [], []
+    cutoff = datetime.now(timezone.utc) - timedelta(days=21)
     for source, url in FEEDS:
         try:
             for story in parse_feed(source, url):
+                date_value = published_at(story[4])
+                if date_value is None or date_value < cutoff:
+                    continue
                 points = score(story[1], story[2])
                 if points:
                     candidates.append((points, story))
@@ -104,9 +125,9 @@ def main():
         "",
         f"Collected: {now:%A, %B %-d, %Y at %I:%M %p Pacific}",
         "",
-        "> Draft candidates only. These are not approved stories. Headlines and summaries come from publisher feeds; check the original article, date, evidence, and context before publishing. Keyword scoring is not fact-checking.",
+        "> Draft candidates only. Articles without a readable publication date or older than 21 days are excluded. Headlines and summaries come from publisher feeds; check the original article, date, evidence, and context before publishing. Keyword scoring is not fact-checking.",
         "",
-        f"Found **{len(ranked)} candidate(s)** with a positive-news keyword signal.",
+        f"Found **{len(ranked)} recent candidate(s)** with a positive-news keyword signal (last 21 days only).",
         "",
     ]
     for i, (points, story) in enumerate(ranked, 1):
