@@ -1,0 +1,10 @@
+{
+  "name": "The Good Daily",
+  "short_name": "Good Daily",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f4ef",
+  "theme_color": "#203b30",
+  "description": "A thoughtful daily briefing of genuinely positive news.",
+  "icons": []
+}
