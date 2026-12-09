@@ -1,6 +1,6 @@
 # The Good Daily — candidate stories
 
-Collected: Tuesday, December 8, 2026 at 10:25 PM Pacific
+Collected: Wednesday, December 9, 2026 at 06:54 AM Pacific
 
 > Draft candidates only. Articles without a readable publication date or older than 21 days are excluded. Headlines and summaries come from publisher feeds; check the original article, date, evidence, and context before publishing. Keyword scoring is not fact-checking.
 
@@ -22,7 +22,15 @@ Found **30 recent candidate(s)** with a positive-news keyword signal (last 21 da
 - Feed description: Scientists have used advanced CT scanning technology to crack the secret four-letter code of a combination lock recovered from a shipwreck more than 400 years old. The discovery solves a centuries-old mystery while raising intriguing new questions about the treasure the lock once protected and the meaning behind its code.
 - Review: ☐ Verify and consider / ☐ Reject
 
-## 3. Your brain has a hidden filter that helps decide which memories to keep
+## 3. Breakthrough drug reverses signs of skin aging and dramatically speeds healing
+- Source: ScienceDaily Health
+- Feed date: Wed, 09 Dec 2026 04:46:59 EST
+- Candidate signal: 6 (automated keyword score only)
+- Original link: https://www.sciencedaily.com/releases/2026/12/261209014531.htm
+- Feed description: Researchers have discovered a promising way to restore the healing power of aging skin by clearing away old, damaged cells that accumulate over time. When applied directly to the skin of older mice, a drug called ABT-263 significantly accelerated wound healing by removing these dysfunctional cells and activating the skin’s natural repair mechanisms. By day 24, 80% of treated mice had fully healed wounds, compared with just 56% of untreated mice.
+- Review: ☐ Verify and consider / ☐ Reject
+
+## 4. Your brain has a hidden filter that helps decide which memories to keep
 - Source: ScienceDaily
 - Feed date: Tue, 08 Dec 2026 08:25:08 EST
 - Candidate signal: 5 (automated keyword score only)
@@ -30,7 +38,7 @@ Found **30 recent candidate(s)** with a positive-news keyword signal (last 21 da
 - Feed description: Scientists have discovered that the amygdala acts as a powerful memory filter, helping the brain decide which experiences to preserve and which to forget. The breakthrough challenges long-standing assumptions about how memories form and reveals a potential new target for treating memory disorders.
 - Review: ☐ Verify and consider / ☐ Reject
 
-## 4. Nuclear fusion breakthrough could help unlock the power of the Sun on Earth
+## 5. Nuclear fusion breakthrough could help unlock the power of the Sun on Earth
 - Source: ScienceDaily
 - Feed date: Sat, 05 Dec 2026 16:29:51 EST
 - Candidate signal: 5 (automated keyword score only)
@@ -38,20 +46,12 @@ Found **30 recent candidate(s)** with a positive-news keyword signal (last 21 da
 - Feed description: Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four decades, researchers have known that heating plasma beyond a critical threshold dramatically reduces turbulence and prevents heat from escaping, but predicting that threshold has remained difficult. The new theory explains how plasma flows, magnetic fields, and particle interactions work together to trigger this remarkable transformation.
 - Review: ☐ Verify and consider / ☐ Reject
 
-## 5. One of the world’s largest insects is making an incredible comeback
+## 6. One of the world’s largest insects is making an incredible comeback
 - Source: ScienceDaily
 - Feed date: Fri, 04 Dec 2026 17:35:33 EST
 - Candidate signal: 5 (automated keyword score only)
 - Original link: https://www.sciencedaily.com/releases/2026/11/261130075024.htm
 - Feed description: Once driven to the brink of extinction, one of the world’s heaviest insects is making a remarkable recovery in New Zealand. Conservationists have released more than 11,000 giant wētā into the wild, establishing new populations and offering hope for other endangered insects.
-- Review: ☐ Verify and consider / ☐ Reject
-
-## 6. Why damaged nerves struggle to heal may come down to a single protein
-- Source: ScienceDaily
-- Feed date: Sat, 28 Nov 2026 19:58:19 EST
-- Candidate signal: 5 (automated keyword score only)
-- Original link: https://www.sciencedaily.com/releases/2026/11/261128005831.htm
-- Feed description: Mount Sinai scientists have discovered a hidden molecular brake that restricts the regeneration of damaged nerve fibers. Releasing this brake improved movement and sensory recovery in injured mice, raising hopes for new treatments for spinal cord injuries and other neurological conditions.
 - Review: ☐ Verify and consider / ☐ Reject
 
 ## 7. Four tiny molecular changes reveal a new way to rewire living cells
@@ -238,12 +238,12 @@ Found **30 recent candidate(s)** with a positive-news keyword signal (last 21 da
 - Feed description: A new clinical trial suggests that popular injections for persistent Achilles tendon pain may offer far less benefit than previously hoped. Researchers found no meaningful improvement in pain or disability compared with a placebo treatment after one year. Although corticosteroid injections provided some short-term relief, the benefits did not last.
 - Review: ☐ Verify and consider / ☐ Reject
 
-## 30. One of the most widely used food additives may trigger gut inflammation
-- Source: ScienceDaily Health
-- Feed date: Mon, 30 Nov 2026 18:22:26 EST
+## 30. Earth’s soil is worth $325 trillion, but we’re treating it like dirt
+- Source: ScienceDaily Environment
+- Feed date: Wed, 02 Dec 2026 06:24:43 EST
 - Candidate signal: 3 (automated keyword score only)
-- Original link: https://www.sciencedaily.com/releases/2026/11/261128014312.htm
-- Feed description: A common food additive found in countless everyday products may have a troubling effect on gut health. Scientists discovered that prolonged xanthan gum consumption in rats triggered colon inflammation, disrupted gut bacteria, and weakened the intestine’s protective barrier. The findings may help explain previous cases of severe intestinal disease in premature infants exposed to the thickener.
+- Original link: https://www.sciencedaily.com/releases/2026/11/261129014718.htm
+- Feed description: Earth’s soil is a vast, interconnected planetary system worth an estimated $325 trillion, yet it lacks the international protections given to the oceans and atmosphere. Scientists are pushing for a landmark global treaty to protect this overlooked resource as widespread degradation threatens ecosystems, food security, and the global economy.
 - Review: ☐ Verify and consider / ☐ Reject
 
 ## Approval checklist
