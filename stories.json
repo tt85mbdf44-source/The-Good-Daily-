@@ -10,7 +10,7 @@
       "summary": "A study involving 47 people with motor-complete spinal cord injuries reported that spinal stimulation enabled voluntary leg movement. Researchers also described a separate case in which noninvasive stimulation helped a man move his legs years after injury.",
       "why": "The findings challenge assumptions about what movement may be possible after severe spinal cord injury and could inform future rehabilitation. This does not mean participants regained normal walking ability; everyday functional benefits still need study.",
       "sourceName": "Medical Xpress",
-      "url": "https://medicalxpress.com/news/2026-12-spinal-cord-stimulation-paralysis-legs.html"
+      "url": "https://medicalxpress.com/news/2026-12-spinal-cord-people-paralysis-legs.html"
     },
     {
       "id": "sawdust-plastics",
@@ -23,14 +23,14 @@
       "url": "https://phys.org/news/2026-12-atmospheric-pressure-plastic-feedstock-sawdust.html"
     },
     {
-      "id": "cairngorms-trees",
+      "id": "rare-leopard-cambodia",
       "category": "Nature",
       "date": "Dec 10, 2026",
-      "title": "Millions of young trees are returning to Scotland's Cairngorms",
-      "summary": "A landscape survey mapped more than six million trees across the Cairngorms, including about 2.65 million under five metres tall. Conservation efforts, including deer management, have helped young native trees survive and regenerate.",
-      "why": "Natural regeneration can restore woodland habitat at scale without having to plant every tree. Continued monitoring will show how much of this growth reaches maturity.",
-      "sourceName": "Happy Eco News",
-      "url": "https://happyeconews.com/native-woodland-expansion-in-the-cairngorms-mapped-tree-by-tree/"
+      "title": "A rare leopard sighting highlights conservation progress in Cambodia",
+      "summary": "A leopard was spotted in Keo Seima Wildlife Sanctuary in Mondulkiri province. Local authorities and environmental rangers increased monitoring and patrols to protect the animal and reduce risks to nearby residents.",
+      "why": "The sighting is an encouraging sign of the sanctuary's biodiversity and the value of continued habitat protection. One sighting alone does not establish a population trend, so continued monitoring is important.",
+      "sourceName": "Agência Kampuchea Press",
+      "url": "https://akp.gov.kh/post/detail/389261"
     },
     {
       "id": "india-educators",
@@ -40,7 +40,7 @@
       "summary": "A feature profiled educators expanding learning opportunities for children facing barriers to education. It highlighted community learning centres and schools created with very limited resources.",
       "why": "Access to education can change opportunities for children and entire communities. The reported programme totals and individual outcomes are publication-reported figures, not independently audited in the feature.",
       "sourceName": "The Better India",
-      "url": "https://www.thebetterindia.com/"
+      "url": "https://thebetterindia.com/education/indian-educators-2026-teachers-education-12881170/amp"
     },
     {
       "id": "poland-bison-rescue",
@@ -50,7 +50,7 @@
       "summary": "After a passerby spotted nine European bison stuck in deep mud in western Poland, conservationists and firefighters worked together to free the animals in a rescue lasting about three hours.",
       "why": "It's a small but meaningful example of people cooperating to protect wildlife. Poland's broader bison recovery also shows what sustained conservation can accomplish.",
       "sourceName": "The Guardian",
-      "url": "https://www.theguardian.com/environment"
+      "url": "https://www.theguardian.com/world/2026/dec/08/herd-nine-european-bison-freed-swamp-rescue-mission-poland"
     },
     {
       "id": "mars-rovers",
@@ -60,7 +60,7 @@
       "summary": "NASA reported new distance and climbing milestones for Perseverance and Curiosity. Perseverance has travelled more than 28 miles on Mars, while Curiosity has climbed more than a kilometre vertically up Mount Sharp.",
       "why": "The rovers continue investigating ancient Martian environments and gathering evidence about whether the planet once had conditions suitable for life. These are mission milestones, not evidence that life has been found.",
       "sourceName": "NASA",
-      "url": "https://www.nasa.gov/"
+      "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/"
     },
     {
       "id": "ancient-eardrum",
@@ -70,7 +70,7 @@
       "summary": "Researchers examining a fossil reptile skull from Texas identified a feature that may be evidence of an eardrum in an early land vertebrate.",
       "why": "If the interpretation holds up, it could help explain the evolution of hearing in land animals. The fossil is crushed, and researchers acknowledge that the feature could be related to fossilization damage.",
       "sourceName": "Smithsonian Magazine",
-      "url": "https://www.smithsonianmag.com/"
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/a-small-smushed-reptile-skull-from-more-than-270-million-years-ago-could-hold-the-earliest-evidence-of-an-eardrum-among-land-animals-180990013/"
     },
     {
       "id": "breast-cancer-dataset",
@@ -80,7 +80,7 @@
       "summary": "Researchers released an open dataset with more than 100,000 annotated cell nuclei from breast tumor tissue from 50 patients, linked with important tumor receptor information.",
       "why": "The resource can help researchers develop and evaluate AI methods for analyzing tissue images. It is a research dataset, not a new diagnostic test ready for clinical use.",
       "sourceName": "Medical Xpress",
-      "url": "https://medicalxpress.com/"
+      "url": "https://medicalxpress.com/news/2026-12-cells-molecular-tumors-dataset-advance.html"
     }
   ]
 }
